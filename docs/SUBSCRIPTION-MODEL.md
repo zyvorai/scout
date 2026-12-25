@@ -1,6 +1,6 @@
 # Scout: support subscriptions
 
-Scout is source-available software. Running it requires a commercial license from Zyvor (sales@zyvor.dev).
+Scout is source-available software. Running it beyond the free grants of the [Free Use Addendum](https://github.com/zyvorai/scout/blob/main/FREE-USE-ADDENDUM.md) requires a commercial license from Zyvor (sales@zyvor.dev).
 
 Teams that want supported releases and defined response targets can buy an annual **support subscription** from Zyvor.
 

@@ -135,9 +135,9 @@ function EnterpriseCTA() {
             Need production support or SLAs?
           </Heading>
           <p className={styles.enterpriseCopy}>
-            Scout's core is under the Zyvor Production Licence v2.0. A 30-day trial
-            is available on request from sales@zyvor.dev (a paid evaluation Order
-            at no charge); production and any other use needs a paid Order. Zyvor Enterprise adds
+            Scout's core is under the Zyvor Production Licence v2.0. Under the Free Use Addendum, evaluation
+            is free for 60 days on any number of nodes (no production use), and use on up to 3 nodes for your own internal
+            operations, production included, is free; beyond that a paid Order is needed. Zyvor Enterprise adds
             production support, SLAs, and additional products for teams
             that need them.
           </p>
