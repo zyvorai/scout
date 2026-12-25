@@ -10,6 +10,8 @@
 
 </div>
 
+**Know which VMs are ready, which are not, and why, before anything moves.**
+
 ![The Scout dashboard served by scout serve](docs/scout-dashboard.png)
 
 Scout assesses and plans migrations from virtualized estates to KVM/KubeVirt and other open platforms. It does **not** modify source workloads or execute migrations.
@@ -32,15 +34,63 @@ Visit <http://127.0.0.1:18447>. For your own estate see [vCenter discovery](docs
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **Discover** | Demo data, VMware vCenter REST discovery, JSON or CSV inventory, and local RVTools, storage, DR and TCO files. [Import](docs/IMPORT.md) |
-| **Explainable readiness** | Every VM starts at 100; each deduction has a rule ID, severity, explanation and recommendation: Ready, Review or Blocked. |
-| **Migration waves** | A dependency graph and waves of workloads that cut over together. |
-| **Planning** | Downtime and maintenance-window planner, wave-plan validator with what-if, and a readiness diff for CI. |
-| **Reports** | HTML report, executive PDF, workbook, SARIF, CSV and a JSON API. [API](docs/API.md) |
-| **Policy** | Waivers with an expiry date and rule overrides. [Policy](docs/POLICY.md) |
-| **Read-only and local** | vCenter credentials stay in memory; imported files are not uploaded; binds to localhost by default. |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Discover**
+
+Demo data, VMware vCenter REST discovery, JSON or CSV inventory, and local RVTools, storage, DR and TCO files. [Import](docs/IMPORT.md)
+
+</td>
+<td width="33%" valign="top">
+
+**Explainable readiness**
+
+Every VM starts at 100; each deduction has a rule ID, severity, explanation and recommendation: Ready, Review or Blocked.
+
+</td>
+<td width="33%" valign="top">
+
+**Migration waves**
+
+A dependency graph and waves of workloads that cut over together.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Planning**
+
+Downtime and maintenance-window planner, wave-plan validator with what-if, and a readiness diff for CI.
+
+</td>
+<td width="33%" valign="top">
+
+**Reports**
+
+HTML report, executive PDF, workbook, SARIF, CSV and a JSON API. [API](docs/API.md)
+
+</td>
+<td width="33%" valign="top">
+
+**Policy**
+
+Waivers with an expiry date and rule overrides. [Policy](docs/POLICY.md)
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Read-only and local**
+
+vCenter credentials stay in memory; imported files are not uploaded; binds to localhost by default.
+
+</td>
+</tr>
+</table>
 
 vCenter fields that the basic VM endpoint does not return are treated as unknown rather than guessed.
 
