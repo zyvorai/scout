@@ -28,8 +28,8 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
-    "@types/react": "^19.3.0",
-    "typescript": "~6.0.2"
+    "@types/react": "^19.3.4",
+    "typescript": "~6.0.3"
   },
   "browserslist": {
     "production": [
