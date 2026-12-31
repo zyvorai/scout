@@ -85,6 +85,8 @@ SCOUT_URL=http://212.8.248.187:19726 ./scripts/smoke-remote.sh
 
 ## Kubernetes (Kustomize)
 
+The default image, `ghcr.io/zyvorai/scout:0.1.0`, is not publicly pullable. Before using the manifests or the chart, build it (`make image`), push it to a registry your cluster can reach, and point the manifests at it (`images:` in `deploy/k8s/kustomization.yaml`, or `--set image.repository=...` with Helm).
+
 ```bash
 kubectl apply -k deploy/k8s
 kubectl -n scout port-forward svc/scout 18447:18447
